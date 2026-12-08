@@ -4,15 +4,14 @@ description: >-
   Information, tools, and resources for managing IETF working group mailing
   lists
 published: true
-date: '2026-08-05T17:43:52.849Z'
+date: '2026-12-08T01:00:55.612Z'
 tags: []
 editor: markdown
 dateCreated: '2021-12-14T18:14:00.690Z'
 ---
 
-# Key background information for list admins
-## Mailman admin interface - Postorius
-IETF mailing lists are operated using Mailman 3, which provides its own admin interface called **Postorius**.  Mailing list admins need to use Postorius to manage their lists. 
+# Management interface
+IETF mailing lists are operated using Mailman 3.  This provides its own admin interface called **Postorius**, which list admins need to use to manage their lists. 
 
 The IETF organizes list management into three domains:
 * https://mailman3.ietf.org/ for IETF lists
@@ -25,7 +24,7 @@ For example, for the list `admin-discuss@ietf.org`, this is: `https://mailman3.i
 
 General information on using the admin interface can be found on the [IETF Website](https://www.ietf.org/participate/lists/#managing).
 
-## Accounts
+## Postorius accounts
 To use Postorius you will need an account. You can create an account on any of the front pages (above) using the **Sign up** menu item.  Only one account is needed - it will automatically apply to the other domains above.
 
 Currently, the account name you use for logging in to Postorius is independent of any other IETF system, so please use any account name that you wish. 
@@ -38,20 +37,10 @@ If you have an account linked to your email address and do not have the permissi
 * To see all the lists for which you are an **owner**: `https://mailman3.[DOMAIN]/mailman3/lists/?role=owner`
 * To see all the lists for which you are a **moderator**: `https://mailman3.[DOMAIN]/mailman3/lists/?role=moderator`
 
-## Integration with Datatracker
-### Working group lists
-The Datatracker page for a WG lists the **mailing lists for that WG** and the list archives. The general form of the Datatracker link is as follows, where `[WGNAME]` is the WG abbrevation: `https://datatracker.ietf.org/group/[WGNAME]/about/`
+# Mail archive
+All messages to public lists are available through the [public mail archive](https://mailarchive.ietf.org).
 
-When a change is made in Datatracker, such as a WG Chair changing, there is currently a manual process that updates Mailman.
-
-Additionally, addresses for group chairs, ADs and other expansions are provided at: `https://datatracker.ietf.org/group/[WGNAME]/email/`
-
-### Non-WG lists
-There is a single Datatracker page that lists all [non-WG lists](https://datatracker.ietf.org/list/nonwg) but this only links to the Mailman page for that list.
-
-Datatracker does not record any other information about non-WG lists.
-
-## Global allowlist and members vs non-members
+# Global allowlist and members vs non-members
 The IETF mailing systems maintains a [global allowlist](/mailing-lists/first-time-subscription#global-allowlist) of addresses that are permitted to send to mailing lists. Any address on that list can send to any mailing list, whether or not it is subscribed to that list.
 
 Each mailing list has
@@ -133,6 +122,19 @@ Found under `Settings->Message Acceptance`, the default value for this is "10". 
 
 ## Maximum message size
 Found under `Settings->Message Acceptance`, the default value for this is "0" which disables any maximum size. You should consider setting a maximum of 10,000 (KB, or 10MB) to avoid large messages being sent directly to a large number of recipients via the list.
+
+# Integration with Datatracker
+## Working group lists
+The Datatracker page for a WG lists the **mailing lists for that WG** and the list archives. The general form of the Datatracker link is as follows, where `[WGNAME]` is the WG abbrevation: `https://datatracker.ietf.org/group/[WGNAME]/about/`
+
+When a change is made in Datatracker, such as a WG Chair changing, there is currently a manual process that updates Mailman.
+
+Additionally, addresses for group chairs, ADs and other expansions are provided at: `https://datatracker.ietf.org/group/[WGNAME]/email/`
+
+## Non-WG lists
+There is a single Datatracker page that lists all [non-WG lists](https://datatracker.ietf.org/list/nonwg) but this only links to the Mailman page for that list.
+
+Datatracker does not record any other information about non-WG lists.
 
 # Further information
 * Guidance on managing [disruptive posting](/mailing-lists/disruptive-posting)
