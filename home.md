@@ -2,7 +2,7 @@
 title: Home
 description: Welcome to the IETF Working Group chairs resources site
 published: true
-date: '2026-11-25T21:06:09.660Z'
+date: '2026-12-08T00:17:49.434Z'
 tags: []
 editor: markdown
 dateCreated: '2022-05-19T18:44:06.132Z'
@@ -16,7 +16,7 @@ The resources are also useful for WG secretaries and others who support WG leade
 
 The side menu of this site is organized by common Chair tasks and responsibilities.  This site links to the authoritative sources for IETF policy and procedure; where there's any difference, those sources take precedence.
 
-**New chair?** Start with [Getting started as a WG Chair](https://chairs.ietf.org/get-started).
+**New chair?** Start with [Getting started as a WG Chair](/get-started).
 **Need help?** Email [support@ietf.org](mailto:support@ietf.org).
 
 ## Connecting to other Chairs
